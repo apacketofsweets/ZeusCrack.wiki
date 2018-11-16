@@ -7,6 +7,6 @@ ZeusCrack simple command-line hash cracking tool that takes in a hash value then
 * -v (Verbose)
 
 ## Wiki:
-[Supported Hash types](https://github.com/apacketofsweets/ZeusCrack/wiki/Supported-Hash-Types)
-[Examples](https://github.com/apacketofsweets/ZeusCrack/wiki/Examples)
-[Python dependencies](https://github.com/apacketofsweets/ZeusCrack/wiki/Python-dependencies)
+* [Supported Hash types](https://github.com/apacketofsweets/ZeusCrack/wiki/Supported-Hash-Types)
+* [Examples](https://github.com/apacketofsweets/ZeusCrack/wiki/Examples)
+* [Python dependencies](https://github.com/apacketofsweets/ZeusCrack/wiki/Python-dependencies)
