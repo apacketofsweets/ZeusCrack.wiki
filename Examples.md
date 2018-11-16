@@ -3,5 +3,7 @@
 
 ## Expected Wordlist format is:
 > Test
+
 > Test123
+
 > Password!
