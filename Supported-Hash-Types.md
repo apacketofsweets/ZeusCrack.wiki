@@ -1,4 +1,3 @@
-## Supported Hash Types: (-t option)
 * md5
 * sha1
 * sha224
