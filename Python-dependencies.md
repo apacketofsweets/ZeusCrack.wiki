@@ -1,4 +1,3 @@
-## Python dependencies:
 * StringIO
 * getopt
 * hashlib
